@@ -69,7 +69,7 @@ Have an idea to make the app better? Feature requests are welcome:
 
 ## 📥 Download the App
 
-The app is available for free on the [Microsoft Store](#).
+The app is available for free on the [Microsoft Store](https://apps.microsoft.com/detail/9MW812BHLZMV?hl=fr&gl=GP&ocid=pdpshare).
 
 ## 📄 License
 

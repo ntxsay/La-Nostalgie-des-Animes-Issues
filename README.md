@@ -36,31 +36,18 @@ Have an idea to make the app better? Feature requests are welcome:
    - How you'd like it to work
    - Examples or mockups, if possible
 
-## 🏷️ Labels
+## 🏷️ Custom Labels
+
+In addition to GitHub's standard labels (`bug`, `enhancement`, `duplicate`, etc.), a few app-specific labels have been added to categorize issues by area:
 
 | Label | Usage |
 |-------|-------|
-| `bug` | An anomaly or malfunction in the app |
-| `enhancement` | A proposed new feature or improvement |
-| `needs-triage` | Issue not yet reviewed by the maintainer |
-| `confirmed` | Bug reproduced and confirmed |
-| `in-progress` | Fix or development currently underway |
-| `fixed` | Fix released in a new version |
-| `implemented` | Feature shipped in a new version |
-| `wontfix` | Won't be fixed (intended behavior or out of scope) |
-| `declined` | Request not accepted |
-| `duplicate` | Already reported in another issue |
-| `needs-more-info` | Additional information needed from the reporter |
-
-## 🔄 Issue Lifecycle
-
-| Status | Description |
-|--------|-------------|
-| `open` | Reported, awaiting review |
-| `confirmed` | Bug reproduced and confirmed |
-| `in progress` | Fix or feature currently being developed |
-| `resolved` | Fix released / feature shipped in a new version |
-| `won't fix` / `declined` | Intended behavior, out of scope, or request not accepted |
+| `anime-general` | Related to anime management in general |
+| `anime-edition` | Related to editing/modifying an anime |
+| `contact-general` | Related to contact in general |
+| `contact-edition` | Related to editing/modifying a contact |
+| `dependencies-general` | Related to dependencies in general (format, adaptation origin, season, audience, target demographic, etc.) |
+| `dependencies-edition` | Related to editing/updating a dependency (format, adaptation origin, season, audience, target demographic, etc.) |
 
 ## 📌 Guidelines
 

@@ -1,0 +1,58 @@
+name: Suggest a feature
+description: An idea to improve La Nostalgie des Animes
+title: "[Feature] "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for your idea!
+        Before submitting, please check that a similar suggestion does not already exist.
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected part of the app
+      options:
+        - Animes
+        - Contacts
+        - Dependencies (categories, age classifications, etc.)
+        - AI assistant
+        - Kitsu import
+        - New part
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: need
+    attributes:
+      label: Need
+      description: What problem or gap would this feature solve?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed feature
+      description: How do you imagine it working?
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional information
+      description: Examples, screenshots, mockups…
+    validations:
+      required: false
+
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Shown in the "About" window.
+      placeholder: e.g. 1.0.0.0
+    validations:
+      required: false
